@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you reference this design, please cite it as below."
+title: "Waypoint: A Proof-Carrying SIEM Migration Copilot on Google Cloud"
+authors:
+  - family-names: Khanna
+    given-names: Vijay
+    affiliation: "Google Cloud"
+version: 1.1.0
+date-released: 2026-12-05
+license: Apache-2.0
+repository-code: "https://github.com/khanna-vijay/waypoint-siem-migration-copilot-gcp"
+keywords: [google-cloud, siem, migration, spanner-graph, gemini, agents, detection-engineering, sigma, bigquery-ml, timesfm]
